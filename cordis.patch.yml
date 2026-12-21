@@ -1,0 +1,4 @@
+# 散户YR工作台 · bundle 声明
+- insert:
+    - id: shyr-workbench
+      name: dsh-shyr-workbench

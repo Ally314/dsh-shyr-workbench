@@ -1,0 +1,49 @@
+{
+  "name": "dsh-shyr-workbench",
+  "version": "1.0.0",
+  "description": "散户YR工作台 —— DeepSeek Harness 插件：池子打分、个股卡片、跟踪与风险提示（研究用，不构成投资建议）",
+  "license": "MIT",
+  "type": "module",
+  "main": "lib/index.js",
+  "exports": {
+    ".": "./lib/index.js",
+    "./client": {
+      "default": "./lib/client.js"
+    }
+  },
+  "files": [
+    "lib",
+    "data",
+    "cordis.patch.yml",
+    "README.md",
+    "CHANGELOG.md",
+    "LICENSE"
+  ],
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "platform": "web",
+      "inject": [
+        "@deepseek-ai/dsh-client-ui-conversation"
+      ]
+    }
+  },
+  "keywords": [
+    "dsh-plugin",
+    "astock",
+    "stock-screener",
+    "dividend",
+    "value-investing",
+    "research"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/<your-name>/dsh-shyr-workbench.git"
+  },
+  "homepage": "https://github.com/<your-name>/dsh-shyr-workbench#readme",
+  "bugs": {
+    "url": "https://github.com/<your-name>/dsh-shyr-workbench/issues"
+  }
+}
