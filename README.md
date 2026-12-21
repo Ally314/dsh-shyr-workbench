@@ -67,6 +67,11 @@ node --check lib/m1.js
 
 版本号在 `package.json`；改动记录见 `CHANGELOG.md`。
 
+## 发布与维护
+
+- 推送分支 / 打 tag * 会自动跑 GitHub Actions（语法检查 + 打包；tag 触发 npm 发布，需要仓库 Secret NPM_TOKEN）
+- 版本规则见 CHANGELOG.md：破坏性改动升 major，新功能升 minor，修复升 patch
+
 ## 许可证
 
 MIT

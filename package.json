@@ -45,5 +45,9 @@
   "homepage": "https://github.com/<your-name>/dsh-shyr-workbench#readme",
   "bugs": {
     "url": "https://github.com/<your-name>/dsh-shyr-workbench/issues"
+  },
+  "scripts": {
+    "check": "node --check lib/index.js && node --check lib/client.js && node --check lib/m1.js",
+    "pack": "npm pack"
   }
 }
